@@ -1,0 +1,10 @@
+venv/
+__pycache__/
+*.pyc
+.env
+credentials.json
+token.json
+*.log
+.claude/
+.DS_Store
+node_modules/

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>com.monarch.meetingnotes</string>
+    <key>ProgramArguments</key>
+    <array>
+        <string>/Users/paigeluben/Documents/meeting_notes_automation/venv/bin/python3</string>
+        <string>/Users/paigeluben/Documents/meeting_notes_automation/meeting_notes_automation.py</string>
+    </array>
+    <key>WorkingDirectory</key>
+    <string>/Users/paigeluben/Documents/meeting_notes_automation</string>
+    <key>StartInterval</key>
+    <integer>3600</integer>
+    <key>EnvironmentVariables</key>
+    <dict>
+        <key>PATH</key>
+        <string>/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin</string>
+        <key>HOME</key>
+        <string>/Users/paigeluben</string>
+    </dict>
+</dict>
+</plist>
